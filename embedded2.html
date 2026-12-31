@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function test(z){
+            if(z==1){
+                document.bgColor="red";
+            }
+            else if(z==2){
+                document.bgColor = "Blue";
+            }
+            else{
+                document.bgColor = "green";
+            }
+            
+        }
+    </script>
+</head>
+<body>
+    <center>
+        <input type="button" value="Red" onclick="test(1);">
+        <input type="button" value="Blue" onclick="test(2);">
+        <input type="button" value="Green" onclick="test(3);">
+    </center>
+</body>
+</html>

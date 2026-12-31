@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      function first() {
+        var a, b, z;
+        a = parseInt(window.document.F1.T1.value);
+        b = parseInt(window.document.F1.T2.value);
+        z = a + b;
+        window.document.F1.T3.value = z;
+      }
+      function second() {
+        var a, b, z;
+        a = parseInt(window.document.F1.T1.value);
+        b = parseInt(window.document.F1.T2.value);
+        z = a - b;
+        window.document.F1.T3.value = z;
+      }
+      function third() {
+        var a, b, z;
+        a = parseInt(window.document.F1.T1.value);
+        b = parseInt(window.document.F1.T2.value);
+        z = a * b;
+        window.document.F1.T3.value = z;
+      }
+      function fourth() {
+        var a, b, z;
+        a = parseInt(document.getElementById("T1").value);
+        b = parseInt(document.getElementById("T2").value);
+        z = a / b;
+        document.getElementById("T3").value = z;
+        document.getElementById("zz").innerHTML = "answer is "+ z;
+      }
+      function fifth(){
+        document.getElementById("T1").value = "";
+        document.getElementById("T2").value = "";
+        document.getElementById("T3").value = "";
+        document.getElementById("T1").focus();
+      }
+      function sixth(){
+        alert("Thanks");
+        window.close();
+      }
+      function seventh(){
+        window.print();
+      }
+    </script>
+  </head>
+  <body>
+    <center>
+      <form name="F1">
+        <input
+          type="text"
+          placeholder="enter first number: "
+          name="T1"
+          id="T1"
+        />
+        <br />
+        <input
+          type="text"
+          placeholder="enter second number: "
+          name="T2"
+          id="T2"
+        />
+        <br />
+        <input type="text" placeholder="answer is..." name="T3" id="T3" />
+        <br />
+        <input type="button" value="add" onclick="first()" />
+        <input type="button" value="subtract" onclick="second()" />
+        <input type="button" value="multiply" onclick="third()" />
+        <input type="button" value="divide" onclick="fourth()" />
+        <br />
+        <input type="button" value="clear" onclick="fifth()" />
+        <input type="button" value="end" onclick="sixth()" />
+        <input type="button" value="print" onclick="seventh()" />
+        <br />
+        <p id="zz">This area is reserved for divide operation</p>
+      </form>
+    </center>
+  </body>
+</html>
